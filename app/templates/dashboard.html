@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Training Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <main class="page">
+        <section class="topbar">
+            <a href="{{ url_for('main.result') }}">← Results</a>
+            <a href="{{ url_for('main.index') }}">Home</a>
+        </section>
+
+        <section class="card">
+            <p class="eyebrow">Performance Summary</p>
+            <h1>Training Dashboard</h1>
+
+            <div class="metric-grid">
+                <div class="metric">
+                    <span>{{ total }}</span>
+                    <p>Total Scenarios</p>
+                </div>
+                <div class="metric">
+                    <span>{{ correct }}</span>
+                    <p>Correct</p>
+                </div>
+                <div class="metric">
+                    <span>{{ incorrect }}</span>
+                    <p>Incorrect</p>
+                </div>
+                <div class="metric">
+                    <span>{{ accuracy }}%</span>
+                    <p>Accuracy</p>
+                </div>
+            </div>
+
+            <div class="insight-box">
+                <h2>Training Insight</h2>
+                <p>
+                    Strong phishing detection depends on noticing patterns:
+                    urgent language, suspicious links, credential requests,
+                    unexpected attachments, and sender domain mismatches.
+                </p>
+                <p>
+                    Scenarios reviewed: {{ phishing_seen }} phishing and {{ safe_seen }} safe.
+                </p>
+            </div>
+
+            <a class="button" href="{{ url_for('main.start_quiz') }}">Start New Simulation</a>
+        </section>
+    </main>
+</body>
+</html>

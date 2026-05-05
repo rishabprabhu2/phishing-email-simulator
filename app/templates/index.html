@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phishing Email Simulator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <main class="hero">
+        <section class="card hero-card">
+            <p class="eyebrow">Cybersecurity Awareness Training</p>
+            <h1>Phishing Email Simulator</h1>
+            <p class="subtitle">
+                Practice identifying suspicious emails through realistic training scenarios.
+                Learn the warning signs before attackers can take advantage of them.
+            </p>
+
+            <div class="feature-grid">
+                <div class="feature">
+                    <h3>Realistic Scenarios</h3>
+                    <p>Review safe and suspicious emails modeled after common workplace threats.</p>
+                </div>
+                <div class="feature">
+                    <h3>Instant Feedback</h3>
+                    <p>Get explanations for each answer and learn which red flags to look for.</p>
+                </div>
+                <div class="feature">
+                    <h3>Accuracy Tracking</h3>
+                    <p>View your score and detection accuracy after completing the simulation.</p>
+                </div>
+            </div>
+
+            <a class="button" href="{{ url_for('main.start_quiz') }}">Start Simulation</a>
+        </section>
+    </main>
+</body>
+</html>

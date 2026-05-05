@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Email Scenario</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <main class="page">
+        <section class="topbar">
+            <a href="{{ url_for('main.index') }}">← Home</a>
+            <span>Question {{ question_number }} of {{ total_questions }}</span>
+        </section>
+
+        <div class="progress">
+            <div class="progress-fill" style="width: {{ progress }}%;"></div>
+        </div>
+
+        <section class="email-card">
+            <div class="email-header">
+                <p><strong>From:</strong> {{ scenario.sender }}</p>
+                <p><strong>Subject:</strong> {{ scenario.subject }}</p>
+            </div>
+            <pre class="email-body">{{ scenario.body }}</pre>
+        </section>
+
+        <form class="answer-card" method="POST">
+            <h2>How would you classify this email?</h2>
+            <div class="button-row">
+                <button class="button danger" type="submit" name="answer" value="phishing">
+                    Suspicious / Phishing
+                </button>
+                <button class="button safe" type="submit" name="answer" value="safe">
+                    Safe
+                </button>
+            </div>
+        </form>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

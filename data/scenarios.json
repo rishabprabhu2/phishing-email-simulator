@@ -1,0 +1,53 @@
+[
+  {
+    "label": "phishing",
+    "sender": "benefits-update@company-verify.example",
+    "subject": "Final notice: confirm your benefits information",
+    "body": "Hello,\n\nYour employee benefits profile is incomplete. Please confirm your login details today to prevent interruption of your benefits access.\n\nUpdate here: http://benefits-secure-update.example\n\nBenefits Support",
+    "indicators": [
+      "Urgent deadline",
+      "Suspicious external link",
+      "Requests login details",
+      "Generic sender identity"
+    ],
+    "explanation": "This is phishing because it uses urgency and asks the user to submit login details through a suspicious link."
+  },
+  {
+    "label": "safe",
+    "sender": "no-reply@university.example",
+    "subject": "Your advising appointment reminder",
+    "body": "Hi,\n\nThis is a reminder that your advising appointment is scheduled for tomorrow. You can review your appointment details by logging into the official student portal.\n\nAcademic Advising",
+    "indicators": [
+      "No suspicious link",
+      "No sensitive information requested",
+      "Mentions official student portal"
+    ],
+    "explanation": "This is safe because it does not ask for credentials and directs the user to a known official portal."
+  },
+  {
+    "label": "phishing",
+    "sender": "delivery-alert@packagetrack-support.example",
+    "subject": "Package held due to unpaid delivery fee",
+    "body": "Your package is on hold because of an unpaid delivery fee. Pay $1.99 immediately to release the shipment.\n\nPayment portal: http://fast-package-release.example",
+    "indicators": [
+      "Unexpected payment request",
+      "Suspicious link",
+      "Urgent language",
+      "Small fee used to encourage quick action"
+    ],
+    "explanation": "This is phishing because it uses a fake delivery issue and suspicious payment link to pressure the user."
+  },
+  {
+    "label": "safe",
+    "sender": "newsletter@cybersecurity.example",
+    "subject": "Monthly security awareness newsletter",
+    "body": "Welcome to this month's security awareness newsletter. This issue covers password managers, multi-factor authentication, and safe browsing habits.\n\nSecurity Awareness Team",
+    "indicators": [
+      "Educational content",
+      "No credential request",
+      "No urgent threat",
+      "No suspicious attachment"
+    ],
+    "explanation": "This is safe because it is informational and does not ask the user to take risky action."
+  }
+]
